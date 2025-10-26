@@ -1,0 +1,12 @@
+[
+  { "Symbol": "AAPL", "Name": "Apple Inc." },
+  { "Symbol": "MSFT", "Name": "Microsoft Corporation" },
+  { "Symbol": "GOOG", "Name": "Alphabet Inc." },
+  { "Symbol": "AMZN", "Name": "Amazon.com Inc." },
+  { "Symbol": "AAIT", "Name": "iShares MSCI All Country Asia Information Technology Index Fund" },
+  { "Symbol": "AAL", "Name": "American Airlines Group, Inc." },
+  { "Symbol": "AAME", "Name": "Atlantic American Corporation" },
+  { "Symbol": "AAOI", "Name": "Applied Optoelectronics, Inc." },
+  { "Symbol": "AAON", "Name": "AAON, Inc." },
+  { "Symbol": "AAVL", "Name": "Avalanche Biotechnologies, Inc." }
+]
